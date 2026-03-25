@@ -1,75 +1,98 @@
-
-#bild {
-    height: 500px;
-    width: 100%;
-background-image: url('https://images.unsplash.com/photo-1697155406055-2db32d47ca07?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
-background-size: contain;
-background-repeat: no-repeat;
-
-}
-
 * {
-
-margin: 0 ;
-padding: 0;
-}
-.rezepte {
-background-color: burlywood;
-
-height: 370px;
-width: 200px;
-position: absolute;
-
-right: 70px;
-top: 250px;
+  margin: 0;
+  padding: 0;
 }
 
-.container {
-    
-column-gap: 300px;
-display: flex;
-list-style-position:inside
-
-}
-li {
-   
-    margin-left: 20px;
-}
 body {
-background-color: rgb(139, 104, 59)
+  background-color: rgb(139, 104, 59);
+}
 
+/* Bilder responsive */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Container */
+.container {
+  display: flex;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+/* Zutaten Box */
+.rezepte {
+  background-color: burlywood;
+  padding: 15px;
+  width: 250px;
+  position: relative;
+}
+
+/* Liste */
+li {
+  margin-left: 20px;
+}
+
+/* Titel + Icon */
+.p {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Pfeil + Text */
+.pfeil {
+  display: flex;
+  align-items: center;
+  gap: 20px;
 }
 
 .symbol {
-height: 68px;
-width: 68px;
+  height: 60px;
+}
 
+/* Footer */
+footer {
+  text-align: center;
 }
-.p {
-    display: flex;
-    column-gap: 60px;
-}
-.pfeil {
-display: flex;
 
+hr {
+  border: 1px solid black;
+}
 
-}
-footer
- {
-text-align: center;
-}
-hr{
-    
-    border: 1px solid black;
-}
 .icon {
-    margin: 20px;
+  margin: 15px;
+  width: 40px;
 }
-.data:visited
-{
-color: mediumspringgreen;
 
+/* Links */
+.data:visited {
+  color: mediumspringgreen;
 }
+
 .data:hover {
-    color: darkgreen;
+  color: darkgreen;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 600px) {
+
+  .container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .rezepte {
+    width: 100%;
+  }
+
+  .p {
+    flex-direction: column;
+  }
+
+  .pfeil {
+    flex-direction: column;
+    text-align: center;
+  }
+
 }
